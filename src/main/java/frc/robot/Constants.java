@@ -18,9 +18,9 @@ public final class Constants {
   }
   public static class IntakeMotors {
     public static final boolean INTAKE_MOTOR_1_INVERTED = true;
-    public static final int INTAKE_MOTOR_ID_1 = 0;
+    public static final int INTAKE_MOTOR_ID_1 = 10;
 
     public static final boolean INTAKE_MOTOR_2_INVERTED = false;
-    public static final int INTAKE_MOTOR_ID_2 = 0;
+    public static final int INTAKE_MOTOR_ID_2 = 11;
   }
 }
