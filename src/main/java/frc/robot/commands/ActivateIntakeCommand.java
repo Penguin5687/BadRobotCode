@@ -9,7 +9,7 @@ public class ActivateIntakeCommand extends Command {
 
     // FIX 1: Exact class name match, capitalized, and NO 'void' keyword
     // FIX 2: Pass the subsystem instance into the parameters
-    public ActivateIntakeCommand(IntakeSubsystem intake) {
+    public activateIntakeCommand(IntakeSubsystem intake) {
         m_intakeSubsystem = intake; // FIX 3: Assign the parameter to your local variable
         addRequirements(m_intakeSubsystem);
     }
